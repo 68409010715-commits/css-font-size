@@ -2,7 +2,7 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <title>Font Size Example</title>
+    <title>Font Size</title>
 
     <!-- Internal CSS -->
     <style>
@@ -11,16 +11,23 @@
             margin: 40px;
         }
 
+        p {
+            font-size: 16px;
+        }
+
         .small-text {
             font-size: 14px;
         }
 
-        .normal-text {
-            font-size: 16px;
-        }
-
         .large-text {
             font-size: 24px;
+            font-weight: bold;
+        }
+
+        .friend-style {
+            font-family: Arial;
+            font-size: 18px;
+            font-weight: bold;
         }
     </style>
 </head>
@@ -28,20 +35,26 @@
 
     <h1 style="font-size: 32px;">หัวข้อหลักของหน้าเว็บ</h1>
 
-    <p class="normal-text">
-        นี่คือข้อความขนาดปกติ ใช้อ่านเนื้อหาทั่วไป
+    <p>
+        นี่คือข้อความขนาดปกติ (16px)
     </p>
 
     <p class="small-text">
-        ข้อความขนาดเล็ก ใช้เป็นหมายเหตุหรือข้อมูลรอง
+        นี่คือข้อความขนาดเล็ก ใช้เป็นข้อมูลรอง
     </p>
 
     <p class="large-text">
-        ข้อความขนาดใหญ่ ใช้เน้นข้อความสำคัญ
+        นี่คือข้อความขนาดใหญ่ ใช้เน้นข้อความสำคัญ
     </p>
 
+    <!-- Inline CSS -->
     <p style="font-size: 20px; color: blue;">
-        ข้อความนี้กำหนดขนาดด้วย Inline CSS
+        ข้อความนี้กำหนดขนาดฟอนต์ด้วย Inline CSS
+    </p>
+
+    <!-- โค้ดตัวอย่างที่เพื่อนใช้ -->
+    <p class="friend-style">
+        ข้อความที่กำหนดรูปแบบฟอนต์
     </p>
 
 </body>
